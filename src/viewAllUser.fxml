@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="609.0" prefWidth="893.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="ViewAllUserController">
+   <children>
+      <Button layoutX="89.0" layoutY="90.0" mnemonicParsing="false" onAction="#goBack" prefHeight="37.0" prefWidth="40.0" text="&lt;">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Button>
+      <Label layoutX="166.0" layoutY="95.0" text="Users">
+         <font>
+            <Font name="System Bold" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="82.0" layoutY="196.0" text="Username">
+         <font>
+            <Font name="System Bold" size="15.0" />
+         </font>
+      </Label>
+      <Label layoutX="249.0" layoutY="196.0" text="Full-name">
+         <font>
+            <Font name="System Bold" size="15.0" />
+         </font>
+      </Label>
+      <Label layoutX="515.0" layoutY="196.0" text="E-mail address">
+         <font>
+            <Font name="System Bold" size="15.0" />
+         </font>
+      </Label>
+      <Label layoutX="735.0" layoutY="196.0" text="Balance">
+         <font>
+            <Font name="System Bold" size="15.0" />
+         </font>
+      </Label>
+      <Label layoutX="80.0" layoutY="239.0" fx:id="username1" text="Username">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Label>
+      <Label layoutX="247.0" layoutY="239.0" fx:id="fullname1" text="Full-name">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Label>
+      <Label layoutX="513.0" layoutY="239.0" fx:id="email1" text="E-mail address">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Label>
+      <Label layoutX="733.0" layoutY="239.0" fx:id="balance1" text="Balance">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Label>
+      <Label layoutX="80.0" layoutY="284.0" fx:id="username2" text="Username">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Label>
+      <Label layoutX="247.0" layoutY="284.0" fx:id="fullname2" text="Full-name">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Label>
+      <Label layoutX="513.0" layoutY="284.0" fx:id="email2" text="E-mail address">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Label>
+      <Label layoutX="733.0" layoutY="284.0" fx:id="balance2" text="Balance">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Label>
+      <Label layoutX="80.0" layoutY="329.0" fx:id="username3" text="Username">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Label>
+      <Label layoutX="247.0" layoutY="329.0" fx:id="fullname3" text="Full-name">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Label>
+      <Label layoutX="513.0" layoutY="329.0" fx:id="email3" text="E-mail address">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Label>
+      <Label layoutX="733.0" layoutY="329.0" fx:id="balance3" text="Balance">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Label>
+      <Label layoutX="80.0" layoutY="376.0" fx:id="username4" text="Username">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Label>
+      <Label layoutX="247.0" layoutY="376.0" fx:id="fullname4" text="Full-name">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Label>
+      <Label layoutX="513.0" layoutY="376.0" fx:id="email4" text="E-mail address">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Label>
+      <Label layoutX="733.0" layoutY="376.0" fx:id="balance4" text="Balance">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Label>
+      <Label layoutX="80.0" layoutY="424.0" fx:id="username5" text="Username">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Label>
+      <Label layoutX="247.0" layoutY="424.0" fx:id="fullname5" text="Full-name">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Label>
+      <Label layoutX="513.0" layoutY="424.0" fx:id="email5" text="E-mail address">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Label>
+      <Label layoutX="733.0" layoutY="424.0" fx:id="balance5" text="Balance">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Label>
+      <Button layoutX="254.0" layoutY="491.0" mnemonicParsing="false" fx:id="prevBtn" onAction="#setPrevious" prefHeight="37.0" prefWidth="44.0" text="&lt;">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Button>
+      <Button layoutX="585.0" layoutY="491.0" mnemonicParsing="false" fx:id="nextBtn" onAction="#setNext" prefHeight="37.0" prefWidth="44.0" text="&gt;">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Button>
+   </children>
+</Pane>
